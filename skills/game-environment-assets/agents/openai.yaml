@@ -1,0 +1,4 @@
+interface:
+  display_name: "Game Environment Assets"
+  short_description: "Create consistent rooms, props, tiles and scenery"
+  default_prompt: "Use $game-environment-assets to create assets matching my game project."

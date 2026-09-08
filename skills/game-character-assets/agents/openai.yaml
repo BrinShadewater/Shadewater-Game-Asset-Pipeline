@@ -1,0 +1,4 @@
+interface:
+  display_name: "Game Character Assets"
+  short_description: "Build consistent character motion and asset packs"
+  default_prompt: "Use $game-character-assets to create assets matching my game project."

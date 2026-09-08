@@ -1,0 +1,29 @@
+{
+  "id": "example-prop",
+  "kind": "prop",
+  "camera": "project-defined",
+  "style_reference": null,
+  "layout_reference": null,
+  "canvas": {
+    "width": 256,
+    "height": 192
+  },
+  "anchor": {
+    "x": 128,
+    "y": 176,
+    "units": "source-pixels"
+  },
+  "alpha": "project-defined",
+  "geometry": {
+    "footprint": null,
+    "ports": [],
+    "collision": null
+  },
+  "consumers": [],
+  "required_variants": [],
+  "reviews": {
+    "visual": "pending",
+    "geometry": "pending",
+    "runtime": "not-requested"
+  }
+}

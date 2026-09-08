@@ -1,0 +1,4 @@
+interface:
+  display_name: "Sprite Animation Maker"
+  short_description: "Make game sprite animation sets."
+  default_prompt: "Use $sprite-animation-maker to create a game-ready sprite animation set from this character concept or reference."
