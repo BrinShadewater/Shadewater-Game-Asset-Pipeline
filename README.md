@@ -8,6 +8,8 @@ Three reusable agent skills, six offline Python helpers, and the production habi
 
 Built while making [BrineSpace](https://github.com/BrinShadewater/BrineSpace). Extracted for your platformer, dungeon crawler, strategy game, cosy village, or whatever deeply specific thing has taken over your evenings.
 
+See the [BrineSpace asset pipeline case study](https://shadewaterlabs.com/projects/brinespace/asset-pipeline) for a real room from source art and rotation checks through to the finished asset in-game.
+
 > The goblin has changed boots between frames. We have a process for this. 🧌
 
 **[Read the explainer](docs/EXPLAINER.md)** · **[Get started](docs/GETTING_STARTED.md)** · **[Use the tools](docs/TOOLS.md)** · **[See the checks](https://github.com/BrinShadewater/Shadewater-Game-Asset-Pipeline/actions/workflows/check.yml)**
