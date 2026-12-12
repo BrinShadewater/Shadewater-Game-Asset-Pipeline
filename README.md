@@ -14,6 +14,46 @@ See the [BrineSpace asset pipeline case study](https://shadewaterlabs.com/projec
 
 **[Read the explainer](docs/EXPLAINER.md)** · **[Get started](docs/GETTING_STARTED.md)** · **[Use the tools](docs/TOOLS.md)** · **[See the checks](https://github.com/BrinShadewater/Shadewater-Game-Asset-Pipeline/actions/workflows/check.yml)**
 
+## 🚀 Try it without an agent
+
+Watch the bottom edge. The little rectangle gets two pixels taller by frame 2, but its feet stay put. On a character, this is where you catch a boot floating above the floor.
+
+![Four enlarged idle frames. The top rises by one pixel, then two, then one. The bottom sits on the same dashed line throughout.](docs/idle-preview.png)
+
+**Try the ZIP with Python 3.10+.** Download the versioned ZIP under **Assets** on the [latest release](https://github.com/BrinShadewater/Shadewater-Game-Asset-Pipeline/releases/latest). Extract it and open a terminal beside `requirements.txt`. The demo supplies the artwork. You can leave Git, your game engine and the goblin out of this.
+
+**Windows / PowerShell**
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe examples/run_demo.py --output work/demo
+```
+
+**macOS / Linux**
+
+```sh
+python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+.venv/bin/python examples/run_demo.py --output work/demo
+```
+
+Compare `work/demo/sprite-contact-sheet.png` with the [original contact sheet](docs/idle-sheet.png). We enlarged the four 32 × 32 frames above and added a line to make the check easy to see.
+
+Open `work/demo/manifest.json` to see which PNG plays when. The idle loop runs at 8 fps. You'll also find cleaned art, an alpha polygon and a source audit in `work/demo/`. Check the inputs in `work/demo/source-review/source-contact-sheet.png`. Use a fresh output folder for a second run.
+
+<details>
+<summary>Prefer a Git checkout?</summary>
+
+```sh
+git clone https://github.com/BrinShadewater/Shadewater-Game-Asset-Pipeline.git
+cd Shadewater-Game-Asset-Pipeline
+```
+
+Run the commands for your operating system above.
+
+</details>
+
 ## 🎯 The idea
 
 Making one good image is a lovely start. Making forty assets with the same camera, sensible pivots, working transparency and enough source history to repair number seventeen is where the afternoon goes.
@@ -50,38 +90,6 @@ flowchart LR
 A **contract** is the useful stuff written down: camera, dimensions, anchor, required animations, entrances, file format, and which part of the game consumes it. There are [environment](skills/game-environment-assets/assets/asset-contract.json) and [character](skills/game-character-assets/assets/character-contract.json) templates, plus a [visual direction worksheet](skills/game-environment-assets/assets/visual-direction.md).
 
 Raw sources and prompts stay with the work. Accepted revisions stay recoverable. Packaging can be rebuilt offline. Future-you gets a folder with answers in it. 🧾
-
-## 🚀 Try it without an agent
-
-You need **Python 3.10+**. The demo supplies the artwork. No API key, image-generation service or game engine required.
-
-**From a ZIP.** Download the versioned ZIP under **Assets** on the [latest release](https://github.com/BrinShadewater/Shadewater-Game-Asset-Pipeline/releases/latest). Extract it, open a terminal in the folder containing `requirements.txt` and run `python -m venv .venv`. Skip the Git commands and pick your operating system below.
-
-**From Git.** If you prefer a checkout, start here.
-
-```sh
-git clone https://github.com/BrinShadewater/Shadewater-Game-Asset-Pipeline.git
-cd Shadewater-Game-Asset-Pipeline
-python -m venv .venv
-```
-
-**Windows / PowerShell:**
-
-```powershell
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt
-.\.venv\Scripts\python.exe examples/run_demo.py --output work/demo
-```
-
-**macOS / Linux:**
-
-```sh
-.venv/bin/python -m pip install -r requirements.txt
-.venv/bin/python examples/run_demo.py --output work/demo
-```
-
-Open `work/demo/sprite-contact-sheet.png` and `work/demo/source-review/source-contact-sheet.png`. You'll also get cleaned art, four frame PNGs, a working animation manifest, alpha polygons and a source-hash audit. Use a fresh output folder for another run.
-
-The little rectangles are test fixtures. Their acting range is limited.
 
 ## 🤖 Give your agent the workflow
 
@@ -145,6 +153,6 @@ Useful neighbours: [Webp Me Daddy](https://github.com/BrinShadewater/Webp-Me-Dad
 
 **MIT.** Use the toolkit in personal or commercial projects, adapt it, and share improvements. The licence covers this toolkit; your source art, references and generated outputs retain their own applicable terms. See [LICENSE](LICENSE).
 
-Found a repeatable failure? Bring a small fixture and the expected behaviour. [Contributing guide →](CONTRIBUTING.md)
+Found a repeatable failure? [Report a bug](https://github.com/BrinShadewater/Shadewater-Game-Asset-Pipeline/issues/new?template=bug_report.md) with a small example you can share. For a security concern, [report it privately](SECURITY.md). [Contributing guide →](CONTRIBUTING.md)
 
 <sub>Built at <a href="https://shadewaterlabs.com/">Shadewater Labs</a> ⚗️ · Keep the sources. Check the pivots. Look at the goblin.</sub>
