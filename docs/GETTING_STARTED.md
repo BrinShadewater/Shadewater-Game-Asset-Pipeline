@@ -2,7 +2,7 @@
 
 ## Run the offline demo
 
-Clone the repository and create an environment using the [README commands](../README.md). `requirements.txt` installs Pillow, NumPy and Shapely. Only alpha registration needs NumPy and Shapely; the other image helpers need Pillow.
+Extract the [release ZIP](https://github.com/BrinShadewater/Shadewater-Game-Asset-Pipeline/releases/latest) or clone the repository, then create a virtual environment using the [README commands](../README.md#-try-it-without-an-agent). `requirements.txt` installs Pillow, NumPy and Shapely. Only alpha registration needs NumPy and Shapely; the other image helpers need Pillow.
 
 Use the environment's Python executable for every command. This avoids accidentally installing dependencies into one interpreter and running another.
 
