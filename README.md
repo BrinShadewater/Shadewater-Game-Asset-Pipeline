@@ -1,6 +1,6 @@
 # 🌊 Shadewater Game Asset Pipeline
 
-![Licence](https://img.shields.io/badge/licence-MIT-blue?style=flat-square) ![Python](https://img.shields.io/badge/python-3.10%2B-3776ab?style=flat-square) ![Agent Skills](https://img.shields.io/badge/agent-skills-d97757?style=flat-square) ![Shadewater Labs](https://img.shields.io/badge/Shadewater%20Labs-%E2%9A%97%EF%B8%8F-6b4fa2?style=flat-square)
+![Licence](https://img.shields.io/badge/licence-MIT-blue?style=flat-square) ![Python](https://img.shields.io/badge/python-3.10%2B-3776ab?style=flat-square) ![Agent Skills](https://img.shields.io/badge/agent-skills-d97757?style=flat-square) ![Shadewater Labs](https://img.shields.io/badge/Shadewater%20Labs-%E2%9A%97%EF%B8%8F-6b4fa2?style=flat-square) [![Release](https://img.shields.io/github/v/release/BrinShadewater/Shadewater-Game-Asset-Pipeline?style=flat-square)](https://github.com/BrinShadewater/Shadewater-Game-Asset-Pipeline/releases/latest)
 
 **Make game assets that belong to the same game. Then keep them that way.** 🎮
 
@@ -53,7 +53,11 @@ Raw sources and prompts stay with the work. Accepted revisions stay recoverable.
 
 ## 🚀 Try it without an agent
 
-You need **Git and Python 3.10+**. The demo uses simple synthetic fixtures, so it needs no API key, image-generation service or game engine.
+You need **Python 3.10+**. The demo supplies the artwork. No API key, image-generation service or game engine required.
+
+**From a ZIP.** Download the versioned ZIP under **Assets** on the [latest release](https://github.com/BrinShadewater/Shadewater-Game-Asset-Pipeline/releases/latest). Extract it, open a terminal in the folder containing `requirements.txt` and run `python -m venv .venv`. Skip the Git commands and pick your operating system below.
+
+**From Git.** If you prefer a checkout, start here.
 
 ```sh
 git clone https://github.com/BrinShadewater/Shadewater-Game-Asset-Pipeline.git
