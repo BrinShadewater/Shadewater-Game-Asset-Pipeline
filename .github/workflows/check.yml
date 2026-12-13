@@ -17,4 +17,19 @@ jobs:
       - run: python -m pip install -r requirements.txt
       - run: python -m unittest discover -s tests -v
       - run: python scripts/check_package.py
-      - run: python examples/run_demo.py --output work/demo
+      - name: Build and extract the tracked files
+        run: |
+          git -c core.autocrlf=false archive --format=zip --prefix=Shadewater-Game-Asset-Pipeline/ --output=package.zip HEAD
+          python -m zipfile -e package.zip unpacked
+      - name: Match the packaged guide to the archived commit
+        shell: python
+        run: |
+          from pathlib import Path
+          from subprocess import check_output
+          guide = Path("unpacked/Shadewater-Game-Asset-Pipeline/README.md")
+          if guide.read_bytes() != check_output(["git", "show", "HEAD:README.md"]):
+              raise SystemExit("The ZIP README differs from the committed guide")
+      - name: Check the extracted ZIP
+        run: python unpacked/Shadewater-Game-Asset-Pipeline/scripts/check_package.py
+      - name: Run the demo from the extracted ZIP
+        run: python unpacked/Shadewater-Game-Asset-Pipeline/examples/run_demo.py --output work/demo
