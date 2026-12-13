@@ -20,6 +20,8 @@ Watch the bottom edge. The little rectangle gets two pixels taller by frame 2, b
 
 ![Four enlarged idle frames. The top rises by one pixel, then two, then one. The bottom sits on the same dashed line throughout.](docs/idle-preview.png)
 
+> The demo in the [v0.1.0](https://github.com/BrinShadewater/Shadewater-Game-Asset-Pipeline/releases/tag/v0.1.0) ZIP generates a contact sheet. The annotated preview and [reference sheet](docs/idle-sheet.png) live in this online guide.
+
 **Try the ZIP with Python 3.10+.** Download the versioned ZIP under **Assets** on the [latest release](https://github.com/BrinShadewater/Shadewater-Game-Asset-Pipeline/releases/latest). Extract it and open a terminal beside `requirements.txt`. The demo supplies the artwork. You can leave Git, your game engine and the goblin out of this.
 
 **Windows / PowerShell**
@@ -38,7 +40,7 @@ python3 -m venv .venv
 .venv/bin/python examples/run_demo.py --output work/demo
 ```
 
-Compare `work/demo/sprite-contact-sheet.png` with the [original contact sheet](docs/idle-sheet.png). We enlarged the four 32 × 32 frames above and added a line to make the check easy to see.
+Compare `work/demo/sprite-contact-sheet.png` with the reference sheet linked above. We enlarged the four 32 × 32 frames above and added a line to make the check easy to see.
 
 Open `work/demo/manifest.json` to see which PNG plays when. The idle loop runs at 8 fps. You'll also find cleaned art, an alpha polygon and a source audit in `work/demo/`. Check the inputs in `work/demo/source-review/source-contact-sheet.png`. Use a fresh output folder for a second run.
 
