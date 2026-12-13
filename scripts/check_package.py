@@ -11,6 +11,10 @@ ROOT = Path(__file__).resolve().parents[1]
 
 def check(root=ROOT):
     errors = []
+    for name in ('README.md', 'LICENSE', 'requirements.txt', 'examples/run_demo.py',
+                 'docs/idle-preview.png', 'docs/idle-sheet.png'):
+        if not (root / name).is_file():
+            errors.append(f'Missing {name}')
     skills = sorted((root / 'skills').glob('*/SKILL.md'))
     if not skills:
         errors.append('No skill entrypoints found')
